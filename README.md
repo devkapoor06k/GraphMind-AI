@@ -235,9 +235,16 @@ http://localhost:8501
 
 ## Application Screenshots
 
-Screenshots and application demonstrations will be added here.
+## Application Screenshots
 
----
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Interactive Knowledge Graph
+![Knowledge Graph](screenshots/knowledge_graph.png)
+
+### AI Question Answering
+![AI Answer](screenshots/ai_answer.png)
 
 ## Project Structure
 

@@ -233,7 +233,6 @@ http://localhost:8501
 
 ---
 
-## Application Screenshots
 
 ## Application Screenshots
 

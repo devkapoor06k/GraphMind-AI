@@ -1,0 +1,23 @@
+# Virtual environment
+knowledgeAI/
+.venv/
+venv/
+
+# API keys
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Vector database
+chroma_db/
+vector_db/
+
+# Generated files
+knowledge_graph.html
+
+# Editor settings
+.vscode/
